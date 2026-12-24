@@ -2,7 +2,7 @@
 
 가입 없이 메타 정적 광고 소재를 제작하는 한국어 브라우저 편집기입니다. 요미몬 샘플을 열거나 자기 상품과 브랜드로 시작할 수 있습니다.
 
-**공개 웹앱**은 운영 배포 후 이곳에 URL을 기재합니다. 개발용 소스의 GitHub 소유자는 `yomimon-parkjeong`을 전제로 합니다.
+**[V1 공개 테스트 앱 열기](https://yomimon-parkjeong.github.io/yomimon-meta-creative-automation/)**
 
 ## 로컬 실행
 
