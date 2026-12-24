@@ -1,0 +1,24 @@
+name: 오류 제보
+description: 예제 프로젝트나 공유 가능한 자료로 오류 재현 방법을 알려 주세요.
+title: "[오류] "
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: 앱 버전 / 브라우저 / 운영체제
+      placeholder: v1.0.0 / Chrome 140 / Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 재현 단계
+      description: 개인정보나 실제 작업·계정 정보가 없는 예제로 작성해 주세요.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 기대 결과와 실제 결과
+    validations:
+      required: true
